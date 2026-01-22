@@ -1,3 +1,11 @@
-export default function Home() {
-  return <h1>HOME PAGE WORKS</h1>
+import React from 'react'
+import Banner from '../banner/Banner.jsx'
+function Home() {
+  return (
+    <div>
+      <Banner />
+    </div>
+  )
 }
+
+export default Home
