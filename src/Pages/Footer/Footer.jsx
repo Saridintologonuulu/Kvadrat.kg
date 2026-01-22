@@ -22,19 +22,19 @@ function Footer() {
               KVADRAT.KG
             </Link>
             <div className="space-y-4">
-              <p className="text-[14px] text-gray-400 font-medium">Наши социальные сети</p>
+              <p className="text-[17px] ">Наши социальные сети</p>
               <div className="flex gap-3">
                 
-                <a href="#" className="w-[34px] h-[34px] rounded-full bg-[#BD1306] flex items-center justify-center hover:opacity-80 transition-opacity">
-                  <img src={icons1} alt="ig" className="w-[18px] h-[18px] invert" />
+                <a href="#" className="w-[34px] h-[34px] rounded-full  flex items-center justify-center hover:opacity-80 transition-opacity">
+                  <img src={icons1} alt="ig" className=" " />
                 </a>
                 {/* WhatsApp */}
-                <a href="#" className="w-[34px] h-[34px] rounded-full bg-[#BD1306] flex items-center justify-center hover:opacity-80 transition-opacity">
-                  <img src={icons2} alt="wa" className="w-[18px] h-[18px] invert" />
+                <a href="#" className="w-[34px] h-[34px] rounded-full  flex items-center justify-center hover:opacity-80 transition-opacity">
+                  <img src={icons2} alt="wa" className=" " />
                 </a>
                 {/* Telegram */}
-                <a href="#" className="w-[34px] h-[34px] rounded-full bg-[#BD1306] flex items-center justify-center hover:opacity-80 transition-opacity">
-                  <img src={icons3} alt="tg" className="w-[18px] h-[18px] invert" />
+                <a href="#" className="w-[34px] h-[34px] rounded-full  flex items-center justify-center hover:opacity-80 transition-opacity">
+                  <img src={icons3} alt="tg" className="" />
                 </a>
               </div>
             </div>
