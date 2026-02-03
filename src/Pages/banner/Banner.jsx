@@ -7,13 +7,13 @@ import ig from '../img/инстаграмм.svg'
 function Banner() {
     return (
         <section 
-            className="relative w-full h-[550px] md:h-[650px] flex items-start bg-cover bg-center bg-no-repeat overflow-hidden"
+            className="relative mt-22 w-full h-[550px] md:h-[650px] flex items-start bg-cover bg-center bg-no-repeat overflow-hidden"
             style={{ 
                 backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.5)), url(${bannerImage})` 
             }}
         >
             {/* pt-32 yoki pt-40 orqali kontentni pastga tushiramiz */}
-            <div className="max-w-[1200px] mx-auto px-6  w-full mt-22 md:pt-44">
+            <div className="max-w-[1200px] mx-auto px-6 w-full mt-22 md:pt-44">
                 
                 {/* Asosiy Sarlavha */}
                 <div className="max-w-[750px] mt-10 mb-13">
